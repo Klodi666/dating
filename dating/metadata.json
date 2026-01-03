@@ -1,0 +1,7 @@
+{
+  "name": "Serene - Serious Connections",
+  "description": "A premium, minimalist dating platform focused on serious relationships, featuring smooth swiping, detailed profiles, and AI-powered conversation starters.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
